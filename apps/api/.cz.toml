@@ -1,0 +1,16 @@
+[tool.commitizen]
+name = "cz_conventional_commits"
+version = "0.1.0"
+version_provider = "commitizen"
+version_scheme = "semver"
+tag_format = "api-v$version"
+ignored_tag_formats = [
+  "web-v*",
+  "v*",
+]
+update_changelog_on_bump = true
+changelog_file = "CHANGELOG.md"
+changelog_incremental = true
+bump_message = "chore(api): bump version $current_version → $new_version"
+major_version_zero = true
+annotated_tag = true

@@ -1,0 +1,7 @@
+# https://lefthook.dev/configuration/
+# https://commitizen-tools.github.io/commitizen/
+
+commit-msg:
+  jobs:
+    - name: commitizen
+      run: cz check --allow-abort --commit-msg-file {1}
